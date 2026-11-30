@@ -1,8 +1,8 @@
-# DataHive Lakehouse Logging System
+# DataHive event pipeline
 
-A Dockerized microservices prototype for user authentication, event creation, asynchronous notifications, PostgreSQL storage, and JSON log files that simulate a simple lakehouse ingestion workflow.
+Follow an event from an authenticated HTTP request to a PostgreSQL record, a RabbitMQ message and the worker’s JSON log. This cloud-computing lab uses Docker Compose so each step can be inspected separately. The log files stand in for the ingestion stage of a lakehouse.
 
-This project was built for the CE408L Cloud Computing Lab final exam. It is intentionally small, but it demonstrates how multiple backend services can coordinate through a database, message queue, and structured file logs.
+[Trace a request](API_TESTING.md) · [Start the services](#run-locally) · [See the lab evidence](CE-408-LAB-FINAL-SCREENSHOTS.pdf)
 
 ## Product case study at a glance
 
